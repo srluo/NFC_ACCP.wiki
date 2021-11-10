@@ -1,6 +1,7 @@
 Welcome to the NFC_ACCP wiki!
-/Users/rogerluo/Desktop/2021-11-10 21.48.26.png
+
 ### 創意啟動之前
+
 使用Arduino IDE來開發與編譯此專案前，請先安裝相關的主板(Board)與會使到的程式庫(Libraries)；
 
 首先，在 Arduino -> Preferences...  裡的 Additional Boards Manager URLs: 加入下面的連結
