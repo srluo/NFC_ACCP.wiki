@@ -18,7 +18,5 @@ Welcome to the NFC_ACCP wiki!
 * OLED Display U8g2
     https://github.com/olikraus/U8g2_Arduino/archive/master.zip
 
-以上，全部安裝成功後，就可以在 <>Code 下載程式原始碼，然後點選 `MP3_ACCP_NFCduino_V1H_EQ.ino` 這個主檔即可。
-
-
+以上，全部安裝成功後，就可以在 <>Code 下載程式原始碼，解開ZIP檔會得到一個名為 `NFC_ACCP-main` 的目錄，請先將此目錄更名為 `MP3_ACCP_NFCduino_V1H_EQ` ，然後在此目錄下，點選主檔 `MP3_ACCP_NFCduino_V1H_EQ.ino` 即可。
 
