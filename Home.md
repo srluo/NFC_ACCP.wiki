@@ -20,3 +20,4 @@ Welcome to the NFC_ACCP wiki!
 
 以上，全部安裝成功後，就可以在 <>Code 下載程式原始碼，解開ZIP檔會得到一個名為 `NFC_ACCP-main` 的目錄，請先將此目錄更名為 `MP3_ACCP_NFCduino_V1H_EQ` ，然後在此目錄下，點選主檔 `MP3_ACCP_NFCduino_V1H_EQ.ino` 即可。
 
+![](https://user-images.githubusercontent.com/17289414/141126640-e4443eec-b2c8-456f-ab1d-756235b6a5ae.png)
