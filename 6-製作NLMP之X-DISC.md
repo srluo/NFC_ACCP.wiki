@@ -8,7 +8,7 @@ NFC音樂牌匾燈座(NFC Lighting Music Plaque)，支援ACCP X-DISC的相容架
 | `0x27` | Folder | CurrTrack | TrackCount | EQ \| MODE |
 
 - 頁`0x24`目前保留給X-DISC播放時紀錄所使用；
-- 頁`0x25`為設定要適用之燈效編號與其對應的參數；
+- 頁`0x25`為設定要顯示之燈效編號與其對應的參數；
 - 頁`0x26`為判別為NLMP專用TAG之識別碼；
 - 頁`0x27`為X-DISC播放設定參數所使用；
 
